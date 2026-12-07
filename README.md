@@ -46,9 +46,9 @@ VocaRush reads a word aloud with text-to-speech, and the player has to type the 
 
 I worked on this team project as the **Mobile Developer** and led the team as **Project Manager**.
 
-- Implemented text-to-speech that reads each word aloud for players to spell.
-- Built quiz gameplay that checks typed answers against the correct spelling.
-- Stored questions, scores, and a leaderboard locally with SQLite to track player progress.
+- Implemented **text-to-speech** that reads each word aloud across 3 difficulty levels, letting players spell what they hear.
+- Built **spelling quiz gameplay** that checks typed answers, helping users practice vocabulary.
+- Stored **questions, scores and a leaderboard** locally with SQLite, so players can track progress and compete.
 
 ## Tech Stack
 
@@ -58,6 +58,7 @@ I worked on this team project as the **Mobile Developer** and led the team as **
 | Framework | B4A (Basic4Android) |
 | Database | SQLite (B4A SQL library) |
 | Speech | Android Text-to-Speech (B4A TTS library) |
+| Testing | BlueStacks (Android emulator) |
 
 ## Project Structure
 
@@ -82,12 +83,12 @@ VocaRush/
 ### Prerequisites
 
 - [B4A](https://www.b4x.com/b4a.html) (free), set up with the Android SDK and Java JDK
-- An Android device or emulator running Android 5.0 (API 21) or newer
+- An Android device or emulator (such as BlueStacks) running Android 5.0 (API 21) or newer
 
 ### Build and Run
 
 ```bash
-git clone https://github.com/kathdzamora/vocarush.git
+git clone https://github.com/kathrinazamora/vocarush.git
 ```
 
 1. Open `spellingGame.b4a` in B4A.
@@ -101,4 +102,4 @@ VocaRush was built as a team project for a mobile development course (April – 
 ## Author
 
 **Kathrina Marhiel Zamora** · BS Information Technology, Pampanga State University
-GitHub: [@kathdzamora](https://github.com/kathdzamora) · Portfolio: [yeldsg-portfolio.vercel.app](https://yeldsg-portfolio.vercel.app) · LinkedIn: [linkedin.com/in/kathdzamora](https://www.linkedin.com/in/kathdzamora)
+GitHub: [@kathrinazamora](https://github.com/kathrinazamora) · Portfolio: [yeldsg-portfolio.vercel.app](https://yeldsg-portfolio.vercel.app) · LinkedIn: [linkedin.com/in/kathrinazamora](https://www.linkedin.com/in/kathrinazamora)
