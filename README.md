@@ -102,4 +102,4 @@ VocaRush was built as a team project for a mobile development course (April – 
 ## Author
 
 **Kathrina Marhiel Zamora** · BS Information Technology, Pampanga State University
-GitHub: [@kathrinazamora](https://github.com/kathrinazamora) · Portfolio: [yeldsg-portfolio.vercel.app](https://yeldsg-portfolio.vercel.app) · LinkedIn: [linkedin.com/in/kathrinazamora](https://www.linkedin.com/in/kathrinazamora)
+GitHub: [@kathrinazamora](https://github.com/kathrinazamora) · Portfolio: [kathrinazamora.site](https://kathrinazamora.site) · LinkedIn: [linkedin.com/in/kathrinazamora](https://www.linkedin.com/in/kathrinazamora)
